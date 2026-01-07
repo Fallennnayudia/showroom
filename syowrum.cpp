@@ -1,1 +1,0 @@
-asal aja ini mah
